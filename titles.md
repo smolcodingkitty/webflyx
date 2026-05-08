@@ -6,3 +6,4 @@
 - The Big Short
 - 12 Monkeys
 - The Curious Case of Benjamin Button
+- A fix to a very annoying bug
